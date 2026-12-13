@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e6acae82d4b887642a9af367a7efe068
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - prefabProyectil: {instanceID: 0}
+  - fuenteSonido: {instanceID: 0}
+  - sonidoDisparo: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
